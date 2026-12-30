@@ -1,12 +1,12 @@
 # Cards Against UX
 
-A party card game about the everyday joys and pains of UX work, made by the [UX Graz](https://www.meetup.com/uxgraz) community.
+A party card game about the everyday joys and pains of UX work, created by the [UX Graz](https://www.meetup.com/uxgraz) community organizers.
 
 This is an open remix of **Cards Against Humanity**. Same game, new cards: a bunch of prompts and answers about research, stakeholders, design systems and everything in between.
 
 ## Who made this
 
-The idea came from the UX Graz organizers, Johannes, Ani, Kornelia and me (Jakob). We sat together, came up with the first batch of cards, and then ran a meetup where everyone could add their own. So this deck belongs to the whole UX Graz community. Thanks to everyone who contributed a card (or a very questionable joke).
+As UX Graz community organizers, we (Johannes, Ani, Kornelia and Jakob) came up with the idea and wrote the first batch of cards together. We then hosted a meetup where everyone could add their own. So this deck belongs to the whole UX Graz community. Thanks to everyone who contributed a card (or a very questionable joke).
 
 ## Print it
 
